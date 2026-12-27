@@ -12,7 +12,7 @@
 
 [🚀 Quick Start](#-quick-start) · [🗂️ Runbooks](#-runbooks-by-symptom) · [🔥 Trending](#-trending-on-devops-tribune) · [💬 Discussions](https://github.com/devopstribune/awesome-devops-runbooks/discussions) · [⭐ Star this repo](https://github.com/devopstribune/awesome-devops-runbooks)
 
-▶️ **Watch:** [DevOps Tribune soft-launch video](https://drive.google.com/file/d/1PILNzu9lWtrPOCxSJNA_-fSF8vhjyv1V/view?usp=drivesdk)
+[![Watch: DevOps Tribune Is Live](https://img.youtube.com/vi/TkOe-j00IiY/maxresdefault.jpg)](https://youtu.be/TkOe-j00IiY)<br>▶️ **Watch:** [DevOps Tribune Is Live: 144 Kubernetes, SRE & Platform Engineering Runbooks](https://youtu.be/TkOe-j00IiY)
 
 </div>
 
